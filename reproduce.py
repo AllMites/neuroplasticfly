@@ -43,8 +43,11 @@ def step(title, argv, skip=False, why=""):
 
 
 def data_is_built():
+    # stderr too: on a first run this legitimately reports "missing data/brain_gpu.npz",
+    # which is the question being asked, not a failure worth printing.
     return subprocess.call([PY, os.path.join("scripts", "checksum_data.py"), "--verify"],
-                           cwd=HERE, stdout=subprocess.DEVNULL) == 0
+                           cwd=HERE, stdout=subprocess.DEVNULL,
+                           stderr=subprocess.DEVNULL) == 0
 
 
 def require_cuda():

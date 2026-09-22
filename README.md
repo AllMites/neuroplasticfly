@@ -17,15 +17,21 @@ saturates because the whole effect is approach-MBON suppression against a floor 
 
 ```
 git clone https://github.com/AllMites/neuroplasticfly && cd neuroplasticfly
-uv sync                      # CUDA 12.8 torch; measured on an RTX 5070 Ti
-python reproduce.py          # ~852 MB download, ~1 min build, ~22 min for rung A seed 0
+uv sync                      # CUDA 12.8 torch
+python reproduce.py
 ```
 
-Last line:
+Measured end to end on a cold clone, 2026-09-23 (RTX 5070 Ti, Python 3.14.4,
+torch 2.11.0+cu128): **7 min** to fetch the 884 MB of inputs, **8 s** to build `data/`,
+**15 s** for the CS gate, **11 min** for the conditioning run. Last line:
 
 ```
-rung A seed 0: DC2 +11.xx Hz (target +11.05 +- 0.6)  PASS  wall clock NN min
+rung A seed 0: DC2 +10.90 Hz (target +11.05 +- 0.6)  PASS  wall clock 11 min
 ```
+
+That run reproduced the host's numbers exactly -- paired +10.90, unpaired +1.51,
+never-paired +0.53, lesion -1.10 Hz -- from nothing but the clone and the two
+downloads, and left the working tree clean.
 
 CUDA is required. The simulation is one flat tensor of 2.7 M edges stepped at 0.1 ms;
 there is no supported CPU path, and `reproduce.py` stops before the long run if it does
