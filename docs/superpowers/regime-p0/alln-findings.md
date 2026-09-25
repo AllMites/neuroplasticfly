@@ -194,7 +194,7 @@ bit-identical. `regime/alln_multiglom.py --negate --seeds 0 2 4`, two 8-glomerul
 | ELN_NEGATE | 120 | 2 | 71/101 0.59 | 73/75 0.20 | 205/188 0.11 | 1101/1215 0.39 |
 | ELN_NEGATE | 120 | 4 | 75/93 0.58 | 69/73 0.17 | 205/165 0.09 | 1106/1149 0.39 |
 
-Verdict against the PRD targets, all at 60 Hz unless stated (KC n = 5,177, central
+Verdict against the plan targets, all at 60 Hz unless stated (KC n = 5,177, central
 n = 32,383):
 
 - **ALPN Jaccard <= 0.35: PASS.** 0.20 / 0.20 / 0.21 across seeds 0/2/4 (base: 0.94-0.95).
@@ -210,7 +210,7 @@ n = 32,383):
   odour B 1206 = 3.72%, 1215 = 3.75%, 1149 = 3.55%.
 
 Four of five targets pass; KC occupancy misses on odour B. Bridge, superseded by
-GAP_COUPLE (PRD phase 2).
+GAP_COUPLE (plan phase 2).
 
 ## 8. GAP_COUPLE primitive landed (sweep is phase 3)
 
@@ -270,7 +270,7 @@ The first ON form built, zeroed and masked a dense `[N, B]` buffer per step to
 move 381 rows. The edge-level form scatters `[2E, B]` straight into `v` with the
 refractory mask gathered per edge end. That recovers most of the gap at B=64
 (-29% -> -19% vs OFF) and none of it at B=8, where per-step launch overhead
-dominates. The PRD's "within 10% of baseline" target was not met and has been
+dominates. The plan's "within 10% of baseline" target was not met and has been
 replaced by "throughput recorded".
 
 Working point is phase 3.
@@ -362,7 +362,7 @@ norm S=0.003        0.760       0.301 0.025-0.045       0.048       0.057  MISS(
 NO ARM PASSES; best negate fails on kc_act; failure mode dead
 ```
 
-**Verdict: no arm passes.** Thresholds are the PRD Success Metrics unchanged -
+**Verdict: no arm passes.** Thresholds are the plan Success Metrics unchanged -
 ALPN Jaccard <= 0.35, KC Jaccard <= 0.20, KC active 2-10% for BOTH odours on
 EVERY seed, central 1-5%, 120 Hz central < 8%. The best arm is the `negate`
 bridge, which misses on one metric only (KC occupancy) and whose failure mode is
@@ -442,13 +442,13 @@ only differing key is `w_n_at_floor` (v1 0, v2neg ~450), which is the counter fi
 **Reading.** The song-conditioning paradigm never traverses the 44 eLNs' edges. Its
 drive enters through the auditory path and reaches the mushroom body without the
 antennal lobe, so negating the eLNs cannot change a single spike in it, and it did not.
-Criterion 2 as written in the PRD ("`condition.py --check` prints ACCEPT on that
+Criterion 2 as written in the plan ("`condition.py --check` prints ACCEPT on that
 brain") is therefore satisfied and says nothing about whether odour separation
 survives plasticity. A criterion 2 that would mean something needs an odour-conditioned
 paradigm (two multi-glomerular odours as CS+, CS-) driven through the AL; that is a new
 spec, not a rerun.
 
-**Decision (2026-09-20).** Stopped here. The PRD's hypothesis (electrical eLN -> PN
+**Decision (2026-09-20).** Stopped here. The plan's hypothesis (electrical eLN -> PN
 coupling reaches criterion 1) is refuted over the range measured (s9); the bridge
 separates odours but leaves odour B at 0.4-2.6% KC occupancy (s7); criterion 2 could
 not be tested by the existing paradigm (this section). What stands: the sim's

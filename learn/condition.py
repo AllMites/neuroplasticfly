@@ -1,7 +1,7 @@
 """Conditioning protocol on the whole-brain fly. Two CS modes.
 
 --cs song (default, unchanged): one trial = 300 ms run_batch with song JO drive
-(gain 3, as reel 3) + song KC fingerprint (authored) + optional US.
+(gain 3, as in the song-drive runs) + song KC fingerprint (authored) + optional US.
 
 --cs odour: the CS is a single ORN channel at 80 Hz through the real antennal
 lobe - no graft, no authored KC fingerprint. CS pair DC2 + D (not DA1, which is
@@ -38,14 +38,14 @@ import gpu_sim as G
 from learn import fingerprint as F
 from learn import plastic as PL
 
-SONGS = {   # name: (wav, offset s)  -- same clips as reel 3 (HANDOFF-reel3.md)
+SONGS = {   # name: (wav, offset s)  -- same clips as the song-drive runs
     "misery": ("flywatch/raw/misery.wav", 0.0),
     "skyhigh": ("flywatch/raw/skyhigh.wav", 55.0),
     "mozart": ("flywatch/raw/mozart.wav", 85.0),
 }
 # Odour CS: one ORN channel each, driven at ORN_HZ through the real AL.
 #
-# The CS pair is DC2 + D, NOT DA1, per the reel-5 PRD decision of 2026-09-20:
+# The CS pair is DC2 + D, NOT DA1, per the project-plan decision of 2026-09-20:
 # DA1 is the cVA pheromone glomerulus (Or67d; Kurtovic, Widmer & Dickson 2007).
 # cVA carries innate valence and drives approach/avoidance without learning, so
 # a shift on DA1 could be innate rather than learned and the shuffle arm would

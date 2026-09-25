@@ -5,7 +5,7 @@ read from the annotation TSV when the meta was built (inside the sim container,
 readout_analysis.py) and then dropped on write. Every probe that needs PAM01..
 PAM15 or any other hemibrain subtype therefore re-parses the 139k-row TSV at
 runtime: regime/sugar_pam_floor1.py:41-49 does exactly that. Flagged as a
-pipeline debt in fly/.claude/HANDOFF-2026-09-22-neuroplas.md.
+pipeline debt in the 2026-09-22 project notes.
 
 Docker is down, so this does NOT rebuild the meta. It reads the existing npz,
 maps root_ids_sorted.npy -> the TSV, and rewrites the same file with one extra

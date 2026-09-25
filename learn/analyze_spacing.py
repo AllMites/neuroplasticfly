@@ -1,6 +1,6 @@
 """Does the rung-3 interference ratio hold at other spacings?
 
-Item 2 of "Do next" in fly/.claude/HANDOFF-2026-09-22-neuroplas.md: interference
+Item 2 of "Do next" in the 2026-09-22 project notes: interference
 was measured at exactly ONE interval (30 relax trials) and one training length,
 and "whether the 5.7x ratio holds elsewhere is unknown".
 

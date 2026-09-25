@@ -6,9 +6,9 @@ odours through its own antennal lobe, and it holds two associations at once.
 
 Daniel Asis, 2026. [ihateflies.ai](https://www.instagram.com/ihateflies.ai)
 
-**v0.1 scope:** this release reproduces paper 0's specificity test; the relearning test and experiment tooling come in later releases.
+**v0.1 scope:** this release reproduces the specificity test of the preprint cited below; the relearning test and experiment tooling come in later releases.
 
-![Rung A: odour conditioning through the real antennal lobe](docs/figures/rung_a.png)
+![Specificity test: odour conditioning through the real antennal lobe](docs/figures/rung_a.png)
 
 One odour (ORN_DC2) is paired with punishment at PPL1 for 30 trials; two others are not.
 The avoid index of the paired odour moves +11.05 Hz and the others barely move. The curve
@@ -43,13 +43,13 @@ not find a device.
 
 | Result | Number | Where it comes from |
 |---|---|---|
-| Rung A, paired odour (ORN_DC2) | **+11.05 +- 0.20 Hz** avoid-index shift, 5/5 seeds same sign | `docs/superpowers/option-a/odour_conditioning_2026-09-21.md` |
-| Rung A, unpaired (ORN_D) | +1.43 +- 0.49 Hz | same |
-| Rung A, never paired (ORN_DA1) | +0.56 +- 0.09 Hz | same |
-| Rung A, plasticity lesioned | -0.73 +- 0.41 Hz | same |
-| Rung A, shuffled eligibility | +0.54, i.e. 4.9% of learn | same |
-| Rung 3, second association on an already-trained brain | +9.655 +- 0.451 Hz = **85.5% of naive** (+11.29), both memories co-present | `docs/superpowers/option-a/persistence_interference_2026-09-21.md` |
-| Reward path | anatomy present and matching Christie et al. 2026 to the synapse; conducts for two hops and **dies at FDA-I -> PAM** (129 synapses, 0.81% of PAM input): 0 of 307 PAM-DANs spiked in 80 runs | `docs/superpowers/reward-path/christie_reconciliation_2026-09-23.md` |
+| Specificity test, paired odour (ORN_DC2) | **+11.05 +- 0.20 Hz** avoid-index shift, 5/5 seeds same sign | `docs/superpowers/option-a/odour_conditioning_2026-09-21.md` |
+| Specificity test, unpaired (ORN_D) | +1.43 +- 0.49 Hz | same |
+| Specificity test, never paired (ORN_DA1) | +0.56 +- 0.09 Hz | same |
+| Specificity test, plasticity lesioned | -0.73 +- 0.41 Hz | same |
+| Specificity test, shuffled eligibility | +0.54, i.e. 4.9% of learn | same |
+| Accumulation test, second association on an already-trained brain | +9.655 +- 0.451 Hz = **85.5% of naive** (+11.29), both memories co-present | `docs/superpowers/option-a/persistence_interference_2026-09-21.md` |
+| Reward path | Christie et al. 2026's sugar-to-PAM result is **not reproduced**: the pathway they describe is present in the connectome at the same synapse counts and conducts for two hops, then **dies at FDA-I -> PAM** (129 synapses, 0.81% of PAM input): 0 of 307 PAM-DANs spiked in 80 runs | `docs/superpowers/reward-path/christie_reconciliation_2026-09-23.md` |
 
 The unconditioned stimulus is therefore injected at PPL1 (punishment) rather than
 recruited through sugar. That is a disclosed shortcut, and the reason for it is measured,
@@ -81,7 +81,7 @@ Fetched on first run, never vendored:
   (Dorkenwald et al. 2024), `proofread_connections_783.feather`, 852,022,274 bytes,
   md5 `f48f972d262323a102aed49af1396b8a`.
 - Annotations: `flyconnectome/flywire_annotations`, Supplemental file 1
-  (Schlegel et al. 2024). Upstream is unversioned, so the commit SHA at fetch time is
+  (Schlegel et al. 2024), pinned to release v3.1.0; the commit SHA and sha256 are
   recorded in `data/ext/annotations_provenance.json`.
 
 **Licence of the data is unresolved and is not mine to resolve**: the Zenodo record
@@ -124,7 +124,7 @@ reproduce their output array for array.
 
 ## Cite
 
-Paper 0 (preprint): Asis, D. (2026). Specific, cumulative and reversible odour learning in a whole-brain connectome model of *Drosophila*. bioRxiv. [BIORXIV LINK]
+Preprint: Asis, D. (2026). Specific, cumulative and reversible odour learning in a whole-brain connectome model of *Drosophila*. bioRxiv. [BIORXIV LINK]
 
 Software: `CITATION.cff`. Code is MIT (`LICENSE`); figures CC-BY; the connectome is not mine to
 license (see *Data*).

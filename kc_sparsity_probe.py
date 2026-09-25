@@ -1,7 +1,7 @@
 """KC sparsity probe: what olfactory drive makes Kenyon cells code sparsely?
 
 Evidence before any plasticity work. Measured 2026-09-19: under audio-only
-song drive (reel 3, gain 3) zero of 5,177 KCs spike; under the chess drive
+song drive (gain 3) zero of 5,177 KCs spike; under the chess drive
 (40 ORN channels at up to 120 Hz) 86% of KCs are active per position. Biology
 says 5-10% of KCs per odor. The dopamine-gated KC->MBON synapse is the only
 well-characterised plastic site in this brain, and it can learn nothing from

@@ -108,7 +108,7 @@ Top last-hop contributors by |contribution| (637 neurons contribute):
 | none | CRE011 | CRE011 | 1 | +8.26e4 | 8.26e4 | 0.000 |
 | MBON | MBON35 | MBON35 | 1 | +8.13e4 | 8.13e4 | 0.000 |
 
-The PRD's guessed US carriers exist: 4,557 non-KC neurons gained a restored edge
+The plan's guessed US carriers exist: 4,557 non-KC neurons gained a restored edge
 onto PAM, 3,616 of them with no `cell_class`/`cell_type` label (the "none"-class
 SMP/CRE population). They are numerous; they are just not on the sugar path at
 hop 2.
@@ -214,7 +214,7 @@ variant and the npz has no further use except as a control.
 
 ---
 
-## L4. Normalisation arm (PRD risk row, never previously run)
+## L4. Normalisation arm (plan risk row, never previously run)
 
 `NORM_TOTAL_TARGET = 29.15`, the value `regime/measure.py` uses, on the patched
 matrix, 3 seeds. **This is a measurement, not a fix.**
@@ -239,7 +239,7 @@ in-degree the patch restored, and on top of that this constant was tuned in
 `regime/measure.py` alongside `SFA_B_INC` and `APL_GRADED`; applied alone it
 produces a near-silent brain. So this arm reports nothing about reward
 specifically. **No number from a normalised run is comparable to any number in
-this doc or in `dan_floor_2026-09-21.md`.** The PRD risk row "normalisation nulls
+this doc or in `dan_floor_2026-09-21.md`.** The plan risk row "normalisation nulls
 the added drive" is answered: yes, catastrophically, which also means it can
 never be the reward fix.
 
@@ -268,7 +268,7 @@ food odour through six DAN types, and Yamagata et al. 2015 (*PNAS*
 112:578-583) and Liu et al. 2012 (*Nature* 488:512-516) established that PAM
 subsets are the sugar-reward carriers whose activation "is increased on
 starvation", with PAM-gamma3 a target of the inhibitory satiety peptide AstA.
-**Conclusion: "state gating" is a credible next PRD** - but note it predicts a
+**Conclusion: "state gating" is a credible next plan** - but note it predicts a
 *modulation* of an existing drive, and L1/L2 show there is no drive here to
 modulate (53 synapses, 0.04% of PAM input). A hunger model on this matrix would
 gate a channel that is structurally absent.
@@ -321,7 +321,7 @@ the DANs and disclose it. If it gives thousands, the DAN-only patch was too
 narrow and the global floor-1 matrix (currently in "What We're NOT Building")
 becomes the experiment, with the ignition regime as the cost.
 
-Do **not** run a hunger/state-gating PRD before that count. State gating
+Do **not** run a hunger/state-gating plan before that count. State gating
 multiplies an existing signal; L1/L2 show the signal is ~0.04% of PAM input, and
 a gate on zero is still zero.
 

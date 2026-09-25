@@ -7,7 +7,7 @@ passed with a reinterpreted criterion. The criterion was narrowed in advance to
 measured on those channels alone.
 
 The chosen channels are **DC2 and D**, with DA1 measured alongside but NOT used
-as a CS. reel-5 PRD decision 2026-09-20: DA1 is the cVA pheromone glomerulus
+as a CS. project-plan decision 2026-09-20: DA1 is the cVA pheromone glomerulus
 (Or67d; Kurtovic, Widmer & Dickson 2007), cVA carries innate valence, so a shift
 on DA1 could be innate rather than learned and the shuffle arm would not
 separate the two. DA1 is reported here so the never-paired probe channel is

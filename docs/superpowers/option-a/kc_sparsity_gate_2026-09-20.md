@@ -134,7 +134,7 @@ setting.** APL is an MB-intrinsic neuron and cannot reach it. The KC code is
 merged because its input is already merged, so no APL configuration can fix it.
 
 `ELN_NEGATE` — the one regime known to un-merge the antennal lobe, from the
-regime PRD closed earlier the same day — confirms this directly:
+regime plan closed earlier the same day — confirms this directly:
 
 | | PN frac | PN Jaccard | KC frac | KC Jaccard | MBON |
 |---|---|---|---|---|---|

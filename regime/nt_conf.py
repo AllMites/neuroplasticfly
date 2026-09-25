@@ -16,7 +16,7 @@ import urllib.request
 import numpy as np
 
 _HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-URL = ("https://raw.githubusercontent.com/flyconnectome/flywire_annotations/main/"
+URL = ("https://raw.githubusercontent.com/flyconnectome/flywire_annotations/v3.1.0/"
        "supplemental_files/Supplemental_file1_neuron_annotations.tsv")
 TSV = os.path.join(_HERE, "data", "ext", "Supplemental_file1_neuron_annotations.tsv")
 OUT = os.path.join(_HERE, "data", "nt_conf.npz")

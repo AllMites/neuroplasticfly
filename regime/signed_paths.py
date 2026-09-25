@@ -214,7 +214,7 @@ def main():
     res["hop2_top_neurons"] = top2
     res["hop2_top_types"] = sorted({str(ct[i]) for i in top2})
 
-    # PRD's guessed US carriers: restored non-KC presynaptic partners of PAM
+    # plan's guessed US carriers: restored non-KC presynaptic partners of PAM
     # with no cell_class / cell_type label ("none"-class SMP/CRE).
     presyn_pam = np.unique(a_pre[~a_kc])
     unl = [int(i) for i in presyn_pam

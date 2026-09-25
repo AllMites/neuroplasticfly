@@ -3,7 +3,7 @@ CC-BY-4.0 for record 10676866, flywire.ai states CC BY-NC. You fetch them, you a
 whichever terms apply to you.
 
   * Supplemental_file1_neuron_annotations.tsv  flyconnectome/flywire_annotations, GitHub
-    main (unversioned upstream: the commit SHA at fetch time is recorded in
+    release v3.1.0 (pinned; the commit SHA is recorded in
     data/ext/annotations_provenance.json)
   * proofread_connections_783.feather          Zenodo 10676866, 852,022,274 bytes,
     md5 f48f972d262323a102aed49af1396b8a
@@ -24,10 +24,10 @@ import urllib.request
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXT = os.path.join(HERE, "data", "ext")
 
-TSV_URL = ("https://raw.githubusercontent.com/flyconnectome/flywire_annotations/main/"
+TSV_URL = ("https://raw.githubusercontent.com/flyconnectome/flywire_annotations/v3.1.0/"
            "supplemental_files/Supplemental_file1_neuron_annotations.tsv")
 TSV = os.path.join(EXT, "Supplemental_file1_neuron_annotations.tsv")
-COMMITS_URL = "https://api.github.com/repos/flyconnectome/flywire_annotations/commits/main"
+COMMITS_URL = "https://api.github.com/repos/flyconnectome/flywire_annotations/commits/v3.1.0"
 
 CON_URL = "https://zenodo.org/api/records/10676866/files/proofread_connections_783.feather/content"
 CON = os.path.join(EXT, "proofread_connections_783.feather")
@@ -117,13 +117,13 @@ def download(url, dest, want_md5=None, want_size=None):
 
 
 def annotations_provenance():
-    """Record which commit of the unversioned annotation repo we took the TSV from."""
+    """Record which commit of the annotation repo (pinned tag) we took the TSV from."""
     sha = "unknown"
     try:
         with urllib.request.urlopen(COMMITS_URL, timeout=30) as resp:
             sha = json.load(resp)["sha"]
     except Exception as exc:                          # offline is not fatal; the hash is
-        print("  could not read the flywire_annotations HEAD sha: %s" % exc)
+        print("  could not read the flywire_annotations v3.1.0 sha: %s" % exc)
     blob = {"url": TSV_URL, "flywire_annotations_commit": sha,
             "fetched": time.strftime("%Y-%m-%d"), "sha256": _sha256(TSV),
             "bytes": os.path.getsize(TSV)}

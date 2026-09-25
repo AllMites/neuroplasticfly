@@ -1,7 +1,7 @@
 # Why DA3 reaches zero Kenyon cells: the chain dies at hop 1, not at the mushroom body
 
 **Date:** 2026-09-22 (06:25 Manila / 2026-09-21 22:25Z)
-**Question:** item 3 of "Do next" in `fly/.claude/HANDOFF-2026-09-22-neuroplas.md` --
+**Question:** item 3 of "Do next" in the 2026-09-22 project notes --
 "Why DA3 reaches zero Kenyon cells and DA2 reaches five. Pre-existing, still unexplained,
 possibly another connectome gap. Check their ALPN degrees against the raw Zenodo export, the
 way the APL in-degree bug was caught."

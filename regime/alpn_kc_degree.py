@@ -1,7 +1,7 @@
 """Why does DA3 reach zero Kenyon cells and DA2 only five?
 
 Open question carried since the odour work, item 3 of "Do next" in
-fly/.claude/HANDOFF-2026-09-22-neuroplas.md. Two candidate explanations, and the
+the 2026-09-22 project notes. Two candidate explanations, and the
 whole point of this script is that they look identical from inside the simulator:
 
   FLOORED  the DA3 ALPN -> KC synapses exist in the proofread connectome but sit

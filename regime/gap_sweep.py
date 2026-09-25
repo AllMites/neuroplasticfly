@@ -1,4 +1,4 @@
-"""GAP_COUPLE / GAP_NORM sweep against PRD criterion 1 (phase 3).
+"""GAP_COUPLE / GAP_NORM sweep against plan criterion 1 (phase 3).
 
 Nine arms, each a fresh GpuSim, on the standard two-odour multi-glomerular probe
 (`regime/alln_multiglom.A` and `.B`, 2 shared glomeruli):
@@ -17,7 +17,7 @@ Nine arms, each a fresh GpuSim, on the standard two-odour multi-glomerular probe
 summed synapse count over the gap edges); it is never hardcoded. The arm list is
 a parameter of `main`, so a later phase can sweep a different one.
 
-Verdict per arm, at SCORE_HZ, against `regime.layers.CRIT1` (the PRD Success
+Verdict per arm, at SCORE_HZ, against `regime.layers.CRIT1` (the plan Success
 Metrics, one copy):
   ALPN Jaccard <= 0.35 (mean over seeds)
   KC Jaccard <= 0.20 (mean over seeds)

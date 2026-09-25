@@ -63,7 +63,7 @@ schedule is every 5 trials**. By the trial-5 probe, 96-109% of the final
 behavioural shift is already there at every eta including 3e-5. Part of the
 "step" is a sampling artefact, not saturation.
 
-Correct the claim in `fly/.claude/HANDOFF-reel4.md`: "weights saturate on
+Correct the claim in an internal project note: "weights saturate on
 training trial 1" holds at the shipped eta, not at every eta. The honest line
 is that no eta in this range produces a curve the current probe schedule can
 resolve, and that at the one eta where the weights are graded the behaviour is

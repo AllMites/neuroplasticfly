@@ -23,7 +23,7 @@ OUT = os.path.join(G._HERE, "results", "apl_jaccard.json")
 T_RUN = 300.0
 ORN_HZ = 80  # 40 Hz leaves half the channels below their own ignition threshold
 # ELN_NEGATE is the one regime known to un-merge the antennal lobe
-# (docs/superpowers, regime PRD, closed 2026-09-20). If the KC codes stay
+# (docs/superpowers, regime plan, closed 2026-09-20). If the KC codes stay
 # merged under it too, the overlap is not the AL broadcast.
 CONFIGS = [("baseline spiking", False, False, None),
            ("ELN_NEGATE", False, False, None, True),

@@ -1,6 +1,6 @@
 # KC excitability under ELN_NEGATE: recruitment is reachable, dead channels are the wall
 
-Phase 1 of the reel-5 PRD. The gate asked for KC active fraction 5-10%, odour Jaccard
+Phase 1 of the project plan. The gate asked for KC active fraction 5-10%, odour Jaccard
 < 0.3, and zero silent channels, at a physiological ORN rate, under `ELN_NEGATE`.
 
 **Verdict: the gate as written FAILS, on one criterion only — silent channels. Recruitment
@@ -85,7 +85,7 @@ little above it.
 
 The gate's zero-silent-channels criterion therefore fails on a **pre-existing defect in two
 specific channels**, not on the excitability work. That defect is already a separate open
-question in the reel-5 PRD and may be another connectome gap of the same family as the APL
+question in the project plan and may be another connectome gap of the same family as the APL
 in-degree bug.
 
 ## Verdict
@@ -104,7 +104,7 @@ separable.
 **This doc does not declare the gate passed.** Redefining a criterion after seeing the
 result is exactly how the 40 Hz false-pass happened last time. The recommendation is to
 narrow the criterion deliberately and in advance — "the chosen CS channels are live and in
-band", with DA1 and DC2 named — and to record that as a decision in the PRD rather than as
+band", with DA1 and DC2 named — and to record that as a decision in the plan rather than as
 a silent reinterpretation here.
 
 ## Measured out — do not re-run

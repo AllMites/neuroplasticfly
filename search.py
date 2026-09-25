@@ -30,7 +30,7 @@ OUT = os.environ.get("FLYCHESS_OUT", ".")
 ARMS = ("none", "fly", "random", "planes")
 # Authored: which checkpoint each arm's prior comes from. The fly arm is the
 # 0.410-vs-random head from runs/fix_nodriven; any other checkpoint makes the
-# phase-4 table incomparable to the PRD's Evidence section. checkpoints/full is
+# phase-4 table incomparable to the plan's Evidence section. checkpoints/full is
 # planes AND fly, so it is neither control nor treatment and is not an arm.
 CKPT = {"fly": "runs/fix_nodriven/checkpoints/reservoir_only/best.pt",
         "planes": "checkpoints/ablation/best.pt"}

@@ -27,7 +27,7 @@ which odour is paired swaps the result cleanly.
 
 ### The CS pair is DC2 + D, and DA1 is deliberately excluded
 
-The roadmap line said "DA1 vs DC2". That contradicted the reel-5 PRD decision of
+The roadmap line said "DA1 vs DC2". That contradicted the project-plan decision of
 2026-09-20 and was wrong: DA1 is the cVA pheromone glomerulus (Or67d; Kurtovic, Widmer &
 Dickson 2007). cVA carries innate valence and drives approach/avoidance without learning,
 so a shift on DA1 could be innate rather than learned and the shuffle arm would not
@@ -91,7 +91,7 @@ learn arm, MBON population rates (Hz, mean over seeds):
 
 The entire +11.05 is approach-MBON drive collapsing from 11.3 Hz to 0.3 Hz. Avoid MBONs do
 not move. **So the honest claim is "the fly stops treating the punished odour as
-attractive", not "the fly learns to avoid it"** — the same asymmetry the reel-5 DN
+attractive", not "the fly learns to avoid it"** — the same asymmetry the earlier DN
 sensitivity work found, and it follows from reward being silent.
 
 It also means the readout is **ceiling-limited**: approach drive cannot go below zero, so
@@ -119,7 +119,7 @@ subtracting it removes shared seed noise.
    Whatever the DN-level effect is, permuting the eligibility trace does not remove it, so
    the *population* signature is not demonstrated to be pairing-specific. Only the
    MBON-level result is. Do not present the DN signature as a learned code without saying
-   this. Related to the known reel-5 finding that shuffle conditions ~1/5 as much rather
+   this. Related to the known earlier finding that shuffle conditions ~1/5 as much rather
    than being inert.
 2. **Five seeds are five noise replicates of ONE brain, not five flies.**
 3. **The US is injected at the dopaminergic neurons.** The connectome as published does not
