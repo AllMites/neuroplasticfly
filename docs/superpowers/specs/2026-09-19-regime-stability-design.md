@@ -2,7 +2,7 @@
 
 Date: 2026-09-19
 Status: design approved; amended 2026-09-19 after the P0 gate fired (see "Re-scope" under P1)
-Supersedes nothing. Depends on: `2026-09-19-plastic-mb-song-conditioning-design.md` (shipped as condition v1).
+Supersedes nothing. Depends on the song-conditioning design (shipped as condition v1; that design doc is not part of this release).
 
 ## The problem, stated properly
 

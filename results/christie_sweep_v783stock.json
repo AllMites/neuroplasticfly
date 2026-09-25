@@ -1,5 +1,5 @@
 {
- "brain": "F:\\Workspace\\Project Files\\fly\\flychess\\data\\brain_gpu.npz",
+ "brain": "data/brain_gpu.npz",
  "n_edges": 2700429,
  "seeds": 5,
  "hz": [

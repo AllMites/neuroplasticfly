@@ -6,6 +6,8 @@ odours through its own antennal lobe, and it holds two associations at once.
 
 Daniel Asis, 2026. [ihateflies.ai](https://www.instagram.com/ihateflies.ai)
 
+**v0.1 scope:** this release reproduces paper 0's specificity test; the relearning test and experiment tooling come in later releases.
+
 ![Rung A: odour conditioning through the real antennal lobe](docs/figures/rung_a.png)
 
 One odour (ORN_DC2) is paired with punishment at PPL1 for 30 trials; two others are not.
@@ -122,5 +124,7 @@ reproduce their output array for array.
 
 ## Cite
 
-`CITATION.cff`. Code is MIT (`LICENSE`); figures CC-BY; the connectome is not mine to
+Paper 0 (preprint): Asis, D. (2026). Specific, cumulative and reversible odour learning in a whole-brain connectome model of *Drosophila*. bioRxiv. [BIORXIV LINK]
+
+Software: `CITATION.cff`. Code is MIT (`LICENSE`); figures CC-BY; the connectome is not mine to
 license (see *Data*).
